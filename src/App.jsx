@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { TodoProvider } from "./context";
+import { TodoProvider } from "./context/Context";
 import "./App.css";
 import TodoForm from "./components/Form";
 import TodoItem from "./components/Item";
