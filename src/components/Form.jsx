@@ -6,16 +6,17 @@ function TodoForm() {
     const {addTodo} = useTodo()
 
     const add = (e) => {
-      e.preventDefault()
+    //   e.preventDefault()
 
       if (!todo) return
 
-      addTodo({ todo, completed: false})
+      addTodo({ todo:todo, completed: false})//app.jsx m jo addTodo function h uska use krre h yha pr uske hisab se hi likhna h
       setTodo("")
     }
 
   return (
-      <form onSubmit={add}  className="flex">
+    //   <form onSubmit={add}  className="flex">// without form tag bhi chalega
+        <div className="flex">
           <input
               type="text"
               placeholder="Write Todo..."
@@ -23,10 +24,11 @@ function TodoForm() {
               value={todo}
               onChange={(e) => setTodo(e.target.value)}
           />
-          <button type="submit" className="rounded-r-lg px-3 py-1 bg-green-600 text-white shrink-0">
+          <button type="submit" className="rounded-r-lg px-3 py-1 bg-green-600 text-white shrink-0"
+          onClick={add}>
               Add
           </button>
-      </form>
+      </div>
   );
 }
 

@@ -32,7 +32,7 @@ function App() {
     );
   };
 
-  useEffect(() => {
+  useEffect(() => {//ye local storage ko data lene k liye h
     const todos = JSON.parse(localStorage.getItem("todos"));
 
     if (todos && todos.length > 0) {
@@ -40,7 +40,7 @@ function App() {
     }
   }, []);
 
-  useEffect(() => {
+  useEffect(() => {//ye store krne k liye h local storage m
     localStorage.setItem("todos", JSON.stringify(todos));
   }, [todos]);
 
